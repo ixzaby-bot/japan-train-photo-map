@@ -1,0 +1,13 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+N02-*_GML.zip
+osm-river-download.json
+.env
+.env.*
+*.local
+*.pem
+*.key
+docs/handoff-v0.2.md
+__pycache__/
